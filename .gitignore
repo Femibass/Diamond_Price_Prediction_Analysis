@@ -1,0 +1,4 @@
+.gradio/
+.ipynb_checkpoints/
+anaconda_projects/
+.idea/
